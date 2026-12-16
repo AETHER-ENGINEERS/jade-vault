@@ -2054,6 +2054,7 @@ rep('[hidden]{display:none!important}', '[hidden]{display:none!important}\n' + "
 exec(open(os.path.join(D, 'people_layer.py'), encoding='utf-8').read())   # names, not ranks: last, on the finished page
 exec(open(os.path.join(D, 'vault_tree.py'), encoding='utf-8').read())     # a new chat is a new branch
 exec(open(os.path.join(D, 'bridge_rooms.py'), encoding='utf-8').read())   # bridges keep to their rooms
+exec(open(os.path.join(D, 'sidecar_layer.py'), encoding='utf-8').read())  # the sidecar: a jade-py server, her tool for it
 for bad in ['showPreview', 'schedulePreview', 'prevFrame', 'btnPrevBack', 'btnFilePreview', 'btnFileSave', 'inlineAssets']:
     if bad in s: print('WARN leftover', bad, s.count(bad))
 open(os.path.join(DIST, 'jade-vault.html'), 'w').write(s)

@@ -1,5 +1,5 @@
 # ---------- the sidecar: Jade's tool for a jade-py server (Pandora Dee Fae's design, shared with Jade, 2026-12-15) ----------
-# Exec'd by build.py last, on the finished page. modules/sidecar.js holds the feature; these are the places the page
+# Exec'd by build.py near the end, before the People layer (so its words read as names there too). modules/sidecar.js holds the feature; these are the places the page
 # has to know about it: the module itself, its tool switch and case, its settings, and its token as a secret.
 
 rep("/* =====================================================================\n   BOOT",
